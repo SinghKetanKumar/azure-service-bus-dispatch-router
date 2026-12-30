@@ -1,0 +1,14 @@
+test_dead_letters_hold_even_if_empty (test_capacity.CapacityTests.test_dead_letters_hold_even_if_empty) ... ok
+test_downstream_ceiling (test_capacity.CapacityTests.test_downstream_ceiling) ... ok
+test_drain_includes_new_traffic (test_capacity.CapacityTests.test_drain_includes_new_traffic) ... ok
+test_invalid_entity (test_capacity.CapacityTests.test_invalid_entity) ... ok
+test_invalid_inputs (test_capacity.CapacityTests.test_invalid_inputs) ... ok
+test_queue_read (test_capacity.CapacityTests.test_queue_read) ... ok
+test_saturated (test_capacity.CapacityTests.test_saturated) ... ok
+test_subscription_read (test_capacity.CapacityTests.test_subscription_read) ... ok
+test_unknown_never_treated_as_zero (test_capacity.CapacityTests.test_unknown_never_treated_as_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
