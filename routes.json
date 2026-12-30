@@ -1,0 +1,5 @@
+{
+  "warehouse": ["created", "cancelled"],
+  "courier": ["packed", "cancelled"],
+  "audit": ["created", "packed", "cancelled"]
+}

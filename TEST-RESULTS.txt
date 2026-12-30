@@ -1,0 +1,21 @@
+test_complete_valid (test_adapter.AdapterTests.test_complete_valid) ... ok
+test_dead_letter_id_mismatch (test_adapter.AdapterTests.test_dead_letter_id_mismatch) ... ok
+test_provision (test_adapter.AdapterTests.test_provision) ... ok
+test_unfiltered_subscription_blocks_setup (test_adapter.AdapterTests.test_unfiltered_subscription_blocks_setup) ... ok
+test_wire_metadata (test_adapter.AdapterTests.test_wire_metadata) ... ok
+test_bad_contracts (test_routing.DispatchTests.test_bad_contracts) ... ok
+test_cancelled (test_routing.DispatchTests.test_cancelled) ... ok
+test_conflicting_payload (test_routing.DispatchTests.test_conflicting_payload) ... ok
+test_created (test_routing.DispatchTests.test_created) ... ok
+test_duplicates_do_not_suppress_other_destinations (test_routing.DispatchTests.test_duplicates_do_not_suppress_other_destinations) ... ok
+test_no_misrouting (test_routing.DispatchTests.test_no_misrouting) ... ok
+test_packed (test_routing.DispatchTests.test_packed) ... ok
+test_replay_after_restart (test_routing.DispatchTests.test_replay_after_restart) ... ok
+test_rules_match_local_decisions (test_routing.DispatchTests.test_rules_match_local_decisions) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.016s
+
+OK
+warehouse evt-1 recorded
+Provisioned dispatch-lab-v1 ['warehouse', 'courier', 'audit']

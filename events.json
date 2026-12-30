@@ -1,0 +1,6 @@
+[
+  {"eventId":"evt-1","orderId":"order-44","kind":"created"},
+  {"eventId":"evt-2","orderId":"order-44","kind":"packed"},
+  {"eventId":"evt-2","orderId":"order-44","kind":"packed"},
+  {"eventId":"evt-3","orderId":"order-44","kind":"cancelled"}
+]
